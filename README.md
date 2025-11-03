@@ -1,0 +1,2 @@
+# HOKAGE-CRASH-V2
+HOKAGE CRASH V2 bug bot style 🤤
